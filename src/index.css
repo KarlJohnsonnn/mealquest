@@ -1,28 +1,27 @@
+@import 'tailwindcss';
+
 :root {
-  --bg: #eef3e6;
-  --ink: #1a2a1c;
-  --muted: #4d5f4f;
-  --brand: #1f6b3a;
-  --brand-deep: #134a28;
-  --accent: #d97706;
-  --leaf: #c4e06a;
-  --panel: rgba(255, 255, 255, 0.72);
-  --line: rgba(31, 107, 58, 0.16);
-  --danger: #b42318;
-  --radius: 18px;
+  --mq-ink: #1a1f1c;
+  --mq-muted: #5c6b63;
+  --mq-brand: #1f3d2f;
+  --mq-brand-soft: #2d5640;
+  --mq-accent: #c4783a;
+  --mq-paper: #e8ece6;
+  --mq-paper-deep: #d5ddd4;
+  --mq-line: #b7c4ba;
+  --mq-ok: #2f6b4f;
   --font-display: 'Fraunces', Georgia, serif;
   --font-body: 'Outfit', system-ui, sans-serif;
-  color: var(--ink);
-  background: var(--bg);
+  color: var(--mq-ink);
+  background: var(--mq-paper);
   font-family: var(--font-body);
+  line-height: 1.45;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
 
-*,
-*::before,
-*::after {
+* {
   box-sizing: border-box;
 }
 
@@ -34,13 +33,273 @@ body,
 
 body {
   margin: 0;
+  min-height: 100dvh;
+  background:
+    radial-gradient(120% 80% at 10% -10%, #f3f6f1 0%, transparent 55%),
+    radial-gradient(90% 60% at 100% 0%, #dfe8dc 0%, transparent 50%),
+    linear-gradient(180deg, #e8ece6 0%, #d9e2d8 100%);
+  background-attachment: fixed;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
 button,
-input {
-  font: inherit;
+a {
+  -webkit-tap-highlight-color: transparent;
 }
 
-button {
+.app-shell {
+  max-width: 28rem;
+  margin: 0 auto;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: calc(4.5rem + env(safe-area-inset-bottom));
+}
+
+.page {
+  padding: 1.25rem 1.1rem 1.5rem;
+  flex: 1;
+}
+
+.brand {
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  color: var(--mq-brand);
+  margin: 0;
+  line-height: 1.1;
+}
+
+.lead {
+  color: var(--mq-muted);
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
+}
+
+.nav-bottom {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 40;
+  display: flex;
+  justify-content: center;
+  padding: 0.5rem 0.75rem calc(0.5rem + env(safe-area-inset-bottom));
+  background: color-mix(in srgb, var(--mq-paper) 88%, transparent);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid color-mix(in srgb, var(--mq-line) 70%, transparent);
+}
+
+.nav-bottom-inner {
+  width: 100%;
+  max-width: 28rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.25rem;
+}
+
+.nav-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.45rem 0.25rem;
+  border-radius: 0.75rem;
+  text-decoration: none;
+  color: var(--mq-muted);
+  font-size: 0.72rem;
+  font-weight: 500;
+}
+
+.nav-link.active {
+  color: var(--mq-brand);
+  background: color-mix(in srgb, var(--mq-brand) 10%, transparent);
+}
+
+.nav-link span.icon {
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.btn {
+  appearance: none;
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 1.1rem;
+  font: inherit;
+  font-weight: 600;
   cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background: var(--mq-brand);
+  color: #f4f7f3;
+}
+
+.btn-primary:hover {
+  background: var(--mq-brand-soft);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--mq-brand);
+  border: 1px solid var(--mq-line);
+}
+
+.btn-accent {
+  background: var(--mq-accent);
+  color: #fff8f1;
+}
+
+.btn-sm {
+  padding: 0.45rem 0.85rem;
+  font-size: 0.85rem;
+}
+
+.slot-row {
+  display: grid;
+  grid-template-columns: 4.5rem 1fr;
+  gap: 0.65rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--mq-line) 55%, transparent);
+}
+
+.slot-day {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--mq-brand);
+}
+
+.slot-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  color: var(--mq-muted);
+}
+
+.chip {
+  display: inline-block;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--mq-brand) 12%, transparent);
+  color: var(--mq-brand);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.chip-muted {
+  background: color-mix(in srgb, var(--mq-muted) 14%, transparent);
+  color: var(--mq-muted);
+}
+
+.check-row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--mq-line) 45%, transparent);
+}
+
+.check-row input {
+  margin-top: 0.2rem;
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--mq-brand);
+}
+
+.check-row.done .name {
+  text-decoration: line-through;
+  color: var(--mq-muted);
+}
+
+.banner {
+  border: 1px solid var(--mq-line);
+  background: color-mix(in srgb, #fff 55%, var(--mq-paper));
+  border-radius: 1rem;
+  padding: 0.9rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.banner strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.fade-in {
+  animation: rise 0.45s ease both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(18, 24, 20, 0.45);
+  z-index: 50;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.sheet {
+  width: 100%;
+  max-width: 28rem;
+  max-height: 80dvh;
+  overflow: auto;
+  background: #f3f6f1;
+  border-radius: 1.25rem 1.25rem 0 0;
+  padding: 1rem 1rem calc(1.25rem + env(safe-area-inset-bottom));
+  animation: sheetUp 0.25s ease;
+}
+
+@keyframes sheetUp {
+  from {
+    transform: translateY(40%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.recipe-option {
+  width: 100%;
+  text-align: left;
+  padding: 0.85rem 0.75rem;
+  border: none;
+  background: transparent;
+  border-bottom: 1px solid var(--mq-line);
+  font: inherit;
+  cursor: pointer;
+}
+
+.recipe-option:active {
+  background: color-mix(in srgb, var(--mq-brand) 8%, transparent);
 }

@@ -1,0 +1,403 @@
+[
+  {
+    "id": "zwiebel",
+    "name": "Zwiebeln",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "stk",
+    "tags": ["veg"]
+  },
+  {
+    "id": "knoblauch",
+    "name": "Knoblauch",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "stk",
+    "tags": ["veg"]
+  },
+  {
+    "id": "karotte",
+    "name": "Karotten",
+    "aisle": "obst_gemuese",
+    "perishable": false,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 500,
+    "tags": ["veg"]
+  },
+  {
+    "id": "paprika",
+    "name": "Paprika",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "stk",
+    "tags": ["veg"]
+  },
+  {
+    "id": "zucchini",
+    "name": "Zucchini",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "stk",
+    "tags": ["veg"]
+  },
+  {
+    "id": "brokkoli",
+    "name": "Brokkoli",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 500,
+    "tags": ["veg"]
+  },
+  {
+    "id": "spinat",
+    "name": "Blattspinat",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 200,
+    "tags": ["veg"]
+  },
+  {
+    "id": "tomate",
+    "name": "Tomaten",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "tags": ["veg"]
+  },
+  {
+    "id": "gurke",
+    "name": "Gurke",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "stk",
+    "tags": ["veg"]
+  },
+  {
+    "id": "zitrone",
+    "name": "Zitrone",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "stk"
+  },
+  {
+    "id": "kartoffel",
+    "name": "Kartoffeln",
+    "aisle": "obst_gemuese",
+    "perishable": false,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 1000,
+    "tags": ["wholegrain"]
+  },
+  {
+    "id": "suesskartoffel",
+    "name": "Süßkartoffeln",
+    "aisle": "obst_gemuese",
+    "perishable": false,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 500,
+    "tags": ["veg"]
+  },
+  {
+    "id": "rucola",
+    "name": "Rucola",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 100,
+    "tags": ["veg"]
+  },
+  {
+    "id": "skyr",
+    "name": "Skyr natur",
+    "aisle": "kuehlregal",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 500,
+    "tags": ["protein"]
+  },
+  {
+    "id": "feta",
+    "name": "Feta",
+    "aisle": "kuehlregal",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 200,
+    "tags": ["protein"]
+  },
+  {
+    "id": "ei",
+    "name": "Eier",
+    "aisle": "kuehlregal",
+    "perishable": false,
+    "pantryStaple": false,
+    "defaultUnit": "stk",
+    "packSize": 10,
+    "tags": ["protein"]
+  },
+  {
+    "id": "lachs",
+    "name": "Lachsfilet",
+    "aisle": "fleisch_fisch",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 250,
+    "tags": ["fish_oily", "protein"]
+  },
+  {
+    "id": "haehnchen",
+    "name": "Hähnchenbrust",
+    "aisle": "fleisch_fisch",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 400,
+    "tags": ["meat", "protein"]
+  },
+  {
+    "id": "rote_linsen",
+    "name": "Rote Linsen",
+    "aisle": "trockenware",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "g",
+    "packSize": 500,
+    "tags": ["legume", "protein"]
+  },
+  {
+    "id": "kichererbsen",
+    "name": "Kichererbsen (Dose)",
+    "aisle": "konserven",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "g",
+    "packSize": 400,
+    "tags": ["legume", "protein"]
+  },
+  {
+    "id": "schwarze_bohnen",
+    "name": "Schwarze Bohnen (Dose)",
+    "aisle": "konserven",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "g",
+    "packSize": 400,
+    "tags": ["legume", "protein"]
+  },
+  {
+    "id": "vollkornreis",
+    "name": "Vollkornreis",
+    "aisle": "trockenware",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "g",
+    "packSize": 500,
+    "tags": ["wholegrain"]
+  },
+  {
+    "id": "vollkornnudeln",
+    "name": "Vollkornnudeln",
+    "aisle": "trockenware",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "g",
+    "packSize": 500,
+    "tags": ["wholegrain"]
+  },
+  {
+    "id": "haferflocken",
+    "name": "Haferflocken",
+    "aisle": "trockenware",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "g",
+    "packSize": 500,
+    "tags": ["wholegrain"]
+  },
+  {
+    "id": "vollkornbrot",
+    "name": "Vollkornbrot",
+    "aisle": "backwaren",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 500,
+    "tags": ["wholegrain"]
+  },
+  {
+    "id": "tomaten_dose",
+    "name": "Tomaten stückig (Dose)",
+    "aisle": "konserven",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "g",
+    "packSize": 400
+  },
+  {
+    "id": "kokosmilch",
+    "name": "Kokosmilch",
+    "aisle": "konserven",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "ml",
+    "packSize": 400
+  },
+  {
+    "id": "olivenoel",
+    "name": "Olivenöl",
+    "aisle": "gewuerze",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "ml",
+    "packSize": 500
+  },
+  {
+    "id": "rapsoel",
+    "name": "Rapsöl",
+    "aisle": "gewuerze",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "ml",
+    "packSize": 500
+  },
+  {
+    "id": "jodsalz",
+    "name": "Jodsalz",
+    "aisle": "gewuerze",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "prise"
+  },
+  {
+    "id": "curry",
+    "name": "Currypulver",
+    "aisle": "gewuerze",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "tl"
+  },
+  {
+    "id": "cumin",
+    "name": "Kreuzkümmel",
+    "aisle": "gewuerze",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "tl"
+  },
+  {
+    "id": "paprikapulver",
+    "name": "Paprikapulver edelsüß",
+    "aisle": "gewuerze",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "tl"
+  },
+  {
+    "id": "sojasauce",
+    "name": "Sojasauce",
+    "aisle": "gewuerze",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "ml",
+    "packSize": 250
+  },
+  {
+    "id": "ingwer",
+    "name": "Ingwer",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g"
+  },
+  {
+    "id": "walnuesse",
+    "name": "Walnüsse",
+    "aisle": "trockenware",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "g",
+    "packSize": 200,
+    "tags": ["nuts"]
+  },
+  {
+    "id": "kichererbsen_mehl",
+    "name": "Kichererbsenmehl",
+    "aisle": "trockenware",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "g",
+    "packSize": 400,
+    "tags": ["legume"]
+  },
+  {
+    "id": "mais",
+    "name": "Mais (Dose)",
+    "aisle": "konserven",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "g",
+    "packSize": 300,
+    "tags": ["veg"]
+  },
+  {
+    "id": "avocado",
+    "name": "Avocado",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "stk",
+    "tags": ["veg"]
+  },
+  {
+    "id": "limette",
+    "name": "Limette",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "stk"
+  },
+  {
+    "id": "koriander",
+    "name": "Koriander frisch",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "bund",
+    "tags": ["veg"]
+  },
+  {
+    "id": "thai_currypaste",
+    "name": "Rote Thai-Currypaste",
+    "aisle": "gewuerze",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "el"
+  },
+  {
+    "id": "tofu",
+    "name": "Tofu natur",
+    "aisle": "kuehlregal",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 400,
+    "tags": ["protein"]
+  }
+]

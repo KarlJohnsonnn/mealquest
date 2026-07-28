@@ -1,0 +1,41 @@
+{
+  "person": {
+    "weight_kg": 80,
+    "target_weight_kg": 70,
+    "sex": "m",
+    "height_cm": 182
+  },
+  "daily": {
+    "energy_kcal": { "min": 2100, "max": 2300, "hard_floor": 1800 },
+    "protein_g": { "min": 95, "max": 130 },
+    "fiber_g": { "min": 30 },
+    "nuts_g": { "target": 25 },
+    "veg_fruit_portions": { "min": 5, "portion_g": 110 }
+  },
+  "household": {
+    "adults": 2,
+    "kids": 1,
+    "portions_per_cooked_dinner": 4.5,
+    "kid_lunch": "kita",
+    "kita_days_per_week": 5,
+    "kid_lunchbox_per_kita_day": ["schnitte", "gemuese", "obst"],
+    "adult_lunch": ["reste", "schnitten"]
+  },
+  "weekly": {
+    "oily_fish_portions": { "min": 1, "max": 2, "portion_g": 140 },
+    "legume_portions": { "min": 3, "portion_g_cooked": 125 },
+    "meat_and_sausage_g": { "max": 300 },
+    "bread_dinners": { "fixed": 3 },
+    "cooked_dinners": { "target": 4 },
+    "shopping_trips": { "max": 1, "plus_fresh_topup": 1 }
+  },
+  "always": {
+    "salt": "jodiert",
+    "grain_default": "vollkorn",
+    "fat_default": ["rapsoel", "olivenoel"]
+  },
+  "supplements": {
+    "vitamin_d_iu": 800,
+    "months": ["10", "11", "12", "01", "02", "03"]
+  }
+}

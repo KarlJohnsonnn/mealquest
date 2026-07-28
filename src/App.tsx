@@ -1,31 +1,25 @@
-import { useState } from 'react'
-import { Hub } from './components/Hub'
-import { LogMeal } from './components/LogMeal'
-import { Trail } from './components/Trail'
-import { useGame } from './hooks/useGame'
-import type { View } from './types'
-import './App.css'
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { AppProvider } from './state/AppContext'
+import { Layout } from './components/Layout'
+import { TodayPage } from './pages/TodayPage'
+import { WeekPage } from './pages/WeekPage'
+import { ShoppingPage } from './pages/ShoppingPage'
+import { RecipesPage } from './pages/RecipesPage'
 
-function App() {
-  const game = useGame()
-  const [view, setView] = useState<View>('hub')
-
+export default function App() {
   return (
-    <div className="app-shell">
-      <div className="atmosphere" aria-hidden />
-      <main className="app">
-        {view === 'hub' ? (
-          <Hub
-            game={game}
-            onLog={() => setView('log')}
-            onTrail={() => setView('trail')}
-          />
-        ) : null}
-        {view === 'log' ? <LogMeal game={game} onBack={() => setView('hub')} /> : null}
-        {view === 'trail' ? <Trail game={game} onBack={() => setView('hub')} /> : null}
-      </main>
-    </div>
+    <AppProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route element={<Layout />}>
+            <Route index element={<TodayPage />} />
+            <Route path="woche" element={<WeekPage />} />
+            <Route path="einkauf" element={<ShoppingPage />} />
+            <Route path="rezepte" element={<RecipesPage />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Route>
+        </Routes>
+      </BrowserRouter>
+    </AppProvider>
   )
 }
-
-export default App

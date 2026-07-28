@@ -1,34 +1,30 @@
 # MealQuest
 
-Gamified meal-habit PWA. **Phase 1** foundation: installable offline shell, daily quest (breakfast / lunch / dinner), XP + streak, local save.
+Offline-first Wochenplaner fürs iPhone. **UI auf Deutsch.** Kein Backend, kein App Store — als PWA zum Homescreen.
 
-## Quick start
+## Für euch beide
+
+- Ein Gerät hält Plan + Daten (IndexedDB).
+- **Liste teilen** → Klartext über WhatsApp/Signal ans andere Elternteil.
+- **Backup exportieren/importieren** für Gerätewechsel.
+
+## Start
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open the local URL Vite prints. Progress lives in `localStorage` (`mealquest.v1`).
+Tests: `npm test` · Build: `npm run build`
 
-```bash
-npm run build
-npm run preview
-```
+iPhone: App unter HTTPS öffnen (z. B. Render Static Site) → Safari → Teilen → **Zum Home-Bildschirm**.
 
-## Phase 1 scope
+## Phase 1 (jetzt)
 
-- Vite + React + TypeScript
-- PWA via `vite-plugin-pwa` (manifest + service worker, auto-update)
-- Hub with brand-first hero + daily quest track
-- Meal logging from a small curated food list
-- Trail screen: XP / streak / rename / reset
-- No backend — browser-only
+Wochenplan mit 3 Brot-Abenden · Eltern-Mittag automatisch (Reste/Schnitten) · Einkaufsliste nach Gang · Teilen · 6 Seed-Rezepte · Offline-PWA.
 
-## Later phases (not in this PR)
+Siehe [ROADMAP.md](./ROADMAP.md) für Phase 2–4.
 
-Macros, custom foods, recipes, sync, accounts.
+## Stack
 
-## Note on provenance
-
-Prior agent run `bc-019fa3b2-7478-79a6-bca6-ae86287bc988` produced `mealquest-phase1.zip`, but that artifact was not reachable from this environment. This branch recreates Phase 1 from the stated stack (Vite + React PWA) and product intent.
+Vite · React · TypeScript · Tailwind · idb-keyval · vite-plugin-pwa · Vitest

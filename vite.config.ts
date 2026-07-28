@@ -1,22 +1,25 @@
+/// <reference types="vitest/config" />
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
   plugins: [
     react(),
+    tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
       manifest: {
         name: 'MealQuest',
         short_name: 'MealQuest',
-        description:
-          'Gamified meal habit tracker — log meals, hit daily quests, grow your streak.',
-        theme_color: '#1f6b3a',
-        background_color: '#f3f6ef',
+        description: 'Wochenplaner fürs Kochen ohne Auswahlparalyse',
+        theme_color: '#1F3D2F',
+        background_color: '#E6EAE4',
         display: 'standalone',
-        orientation: 'portrait-primary',
+        orientation: 'portrait',
+        lang: 'de',
         start_url: '/',
         icons: [
           {
@@ -38,11 +41,12 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2}'],
-      },
-      devOptions: {
-        enabled: true,
+        globPatterns: ['**/*.{js,css,html,ico,png,svg,json,woff2}'],
       },
     }),
   ],
+  test: {
+    environment: 'node',
+    include: ['src/**/*.test.ts'],
+  },
 })
