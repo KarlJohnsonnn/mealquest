@@ -1,0 +1,46 @@
+:root {
+  --bg: #eef3e6;
+  --ink: #1a2a1c;
+  --muted: #4d5f4f;
+  --brand: #1f6b3a;
+  --brand-deep: #134a28;
+  --accent: #d97706;
+  --leaf: #c4e06a;
+  --panel: rgba(255, 255, 255, 0.72);
+  --line: rgba(31, 107, 58, 0.16);
+  --danger: #b42318;
+  --radius: 18px;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Outfit', system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
