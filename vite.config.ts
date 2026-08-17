@@ -4,7 +4,24 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
+const base = normalizeBase(process.env.BASE_PATH)
+
+function normalizeBase(raw: string | undefined): string {
+  if (!raw || raw === '/') return '/'
+  const withSlash = raw.endsWith('/') ? raw : `${raw}/`
+  return withSlash.startsWith('/') ? withSlash : `/${withSlash}`
+}
+
 export default defineConfig({
+  base,
+  server: {
+    host: true,
+    port: 5173,
+  },
+  preview: {
+    host: true,
+    port: 4173,
+  },
   plugins: [
     react(),
     tailwindcss(),
@@ -20,7 +37,9 @@ export default defineConfig({
         display: 'standalone',
         orientation: 'portrait',
         lang: 'de',
-        start_url: '/',
+        id: base,
+        start_url: base,
+        scope: base,
         icons: [
           {
             src: 'pwa-192.png',
@@ -42,6 +61,25 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,json,woff2}'],
+        navigateFallback: 'index.html',
+        runtimeCaching: [
+          {
+            urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'google-fonts-css',
+              expiration: { maxEntries: 8, maxAgeSeconds: 60 * 60 * 24 * 365 },
+            },
+          },
+          {
+            urlPattern: /^https:\/\/fonts\.gstatic\.com\/.*/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'google-fonts-files',
+              expiration: { maxEntries: 16, maxAgeSeconds: 60 * 60 * 24 * 365 },
+            },
+          },
+        ],
       },
     }),
   ],

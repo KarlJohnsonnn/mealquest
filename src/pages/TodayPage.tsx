@@ -138,9 +138,12 @@ export function TodayPage() {
         </section>
       )}
 
-      <p style={{ marginTop: '1.5rem' }}>
+      <p style={{ marginTop: '1.5rem', display: 'flex', flexWrap: 'wrap', gap: '0.85rem' }}>
         <Link to="/woche" style={{ color: 'var(--mq-brand)', fontWeight: 600 }}>
           Wochenplan öffnen →
+        </Link>
+        <Link to="/iphone" style={{ color: 'var(--mq-brand)', fontWeight: 600 }}>
+          Am iPhone testen →
         </Link>
       </p>
 
