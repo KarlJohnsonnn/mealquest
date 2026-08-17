@@ -2,16 +2,36 @@ import {
   AISLE_LABELS,
   AISLE_ORDER,
   type Ingredient,
+  type LunchboxDay,
   type Recipe,
   type ShoppingLine,
   type ShoppingList,
+  type Unit,
   type WeekPlan,
 } from '../types'
-import { recipeById, scaleFactor } from './planner'
+import { BREAD_PER_KITA_DAY, optionByIngredient } from './lunchbox'
+import { addDays, recipeById, scaleFactor } from './planner'
 
 function ceilToPack(qty: number, packSize?: number): number {
   if (!packSize || packSize <= 0) return Math.ceil(qty * 100) / 100
   return Math.ceil(qty / packSize) * packSize
+}
+
+function addNeed(
+  acc: Map<string, { qty: number; unit: Unit; fromRecipes: Set<string> }>,
+  ingredientId: string,
+  qty: number,
+  unit: Unit,
+  source: string,
+) {
+  const prev = acc.get(ingredientId) ?? {
+    qty: 0,
+    unit,
+    fromRecipes: new Set<string>(),
+  }
+  prev.qty += qty
+  prev.fromRecipes.add(source)
+  acc.set(ingredientId, prev)
 }
 
 export function buildShoppingList(
@@ -19,11 +39,12 @@ export function buildShoppingList(
   recipes: Recipe[],
   ingredients: Ingredient[],
   pantryCovered: Record<string, number> = {},
+  lunchboxes: LunchboxDay[] = [],
 ): ShoppingList {
   const byId = new Map(ingredients.map((i) => [i.id, i]))
   const acc = new Map<
     string,
-    { qty: number; unit: string; fromRecipes: Set<string> }
+    { qty: number; unit: Unit; fromRecipes: Set<string> }
   >()
 
   for (const slot of plan.slots) {
@@ -34,15 +55,25 @@ export function buildShoppingList(
 
     for (const ri of recipe.ingredients) {
       if (ri.optional) continue
-      const key = ri.ingredientId
-      const prev = acc.get(key) ?? {
-        qty: 0,
-        unit: ri.unit,
-        fromRecipes: new Set<string>(),
-      }
-      prev.qty += ri.qty * factor
-      prev.fromRecipes.add(recipe.title)
-      acc.set(key, prev)
+      addNeed(acc, ri.ingredientId, ri.qty * factor, ri.unit, recipe.title)
+    }
+  }
+
+  const weekEnd = addDays(plan.weekStart, 6)
+  for (const day of lunchboxes) {
+    if (day.date < plan.weekStart || day.date > weekEnd) continue
+    addNeed(
+      acc,
+      BREAD_PER_KITA_DAY.ingredientId,
+      BREAD_PER_KITA_DAY.qty,
+      BREAD_PER_KITA_DAY.unit,
+      'Brotdose',
+    )
+    for (const slot of day.items) {
+      if (slot.kind === 'extra') continue
+      const opt = optionByIngredient(slot.ingredientId, slot.kind)
+      if (!opt) continue
+      addNeed(acc, opt.ingredientId, opt.qtyPerDay, opt.unit, 'Brotdose')
     }
   }
 
@@ -103,7 +134,7 @@ export function formatShoppingShareText(list: ShoppingList): string {
   }
 
   if (list.main.length === 0) {
-    lines.push('(noch keine Rezepte im Plan)')
+    lines.push('(Liste noch leer)')
   }
 
   return lines.join('\n')

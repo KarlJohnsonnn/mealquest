@@ -19,11 +19,15 @@ Tests: `npm test` · Build: `npm run build`
 
 iPhone: App unter HTTPS öffnen (z. B. Render Static Site) → Safari → Teilen → **Zum Home-Bildschirm**.
 
-## Phase 1 (jetzt)
+## Phase 1
 
-Wochenplan mit 3 Brot-Abenden · Eltern-Mittag automatisch (Reste/Schnitten) · Einkaufsliste nach Gang · Teilen · 6 Seed-Rezepte · Offline-PWA.
+Wochenplan mit 3 Brot-Abenden · Eltern-Mittag automatisch (Reste/Schnitten) · Einkaufsliste nach Gang · Teilen · Seed-Rezepte · Offline-PWA.
 
-Siehe [ROADMAP.md](./ROADMAP.md) für Phase 2–4.
+## Phase 2 (jetzt)
+
+Brotdose (Mo–Fr Rotation) · Wochen-Wurf · Gekocht-Log · Abholtag nur `schnell`.
+
+Siehe [ROADMAP.md](./ROADMAP.md) für Phase 3–4.
 
 ## Stack
 

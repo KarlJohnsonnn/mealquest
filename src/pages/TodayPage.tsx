@@ -7,16 +7,30 @@ import {
   recipeById,
   toISODate,
 } from '../lib/planner'
-import { RecipePicker } from '../components/RecipePicker'
+import { lunchboxDatePackedTonight } from '../lib/lunchbox'
+import { WurfSheet } from '../components/WurfSheet'
+import { LunchboxCard } from '../components/LunchboxCard'
 
 export function TodayPage() {
-  const { ready, plan, recipes, assignRecipe } = useApp()
+  const {
+    ready,
+    plan,
+    recipes,
+    lunchboxes,
+    cookLog,
+    markCooked,
+    markPacked,
+    rerollLunchbox,
+  } = useApp()
   const today = toISODate(new Date())
-  const [pickerOpen, setPickerOpen] = useState(false)
+  const [wurfOpen, setWurfOpen] = useState(false)
 
   const evening = getSlot(plan, today, 'abend')
   const lunch = getSlot(plan, today, 'mittag')
   const recipe = recipeById(recipes, evening?.recipeId)
+  const cooked = cookLog.some((e) => e.date === today && e.recipeId === recipe?.id)
+  const packFor = lunchboxDatePackedTonight(today)
+  const box = packFor ? lunchboxes.find((d) => d.date === packFor) : undefined
 
   if (!ready) {
     return (
@@ -63,8 +77,7 @@ export function TodayPage() {
           <div className="banner">
             <strong>{recipe.title}</strong>
             <p className="lead">
-              {recipe.minutesTotal} Min · {recipe.effort} ·{' '}
-              {recipe.comfort}
+              {recipe.minutesTotal} Min · {recipe.effort} · {recipe.comfort}
             </p>
             {recipe.kid.verdict === 'mit_anpassung' && (
               <p className="chip" style={{ marginTop: '0.5rem' }}>
@@ -78,31 +91,52 @@ export function TodayPage() {
                 </li>
               ))}
             </ol>
-            <button
-              type="button"
-              className="btn btn-ghost btn-sm"
-              style={{ marginTop: '0.75rem' }}
-              onClick={() => setPickerOpen(true)}
-            >
-              Austauschen
-            </button>
+            <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap', marginTop: '0.75rem' }}>
+              <button
+                type="button"
+                className={cooked ? 'btn btn-ghost btn-sm' : 'btn btn-primary btn-sm'}
+                onClick={() => markCooked(today, recipe.id)}
+              >
+                {cooked ? 'Gekocht ✓' : 'Gekocht'}
+              </button>
+              <button
+                type="button"
+                className="btn btn-ghost btn-sm"
+                onClick={() => setWurfOpen(true)}
+              >
+                Austauschen
+              </button>
+            </div>
           </div>
         )}
         {evening?.kind === 'recipe' && !recipe && (
           <div className="banner">
             <strong>Noch kein Rezept</strong>
-            <p className="lead">Tippe und wähle — drei Entscheidungen reichen.</p>
+            <p className="lead">Drei Kandidaten — eine Entscheidung.</p>
             <button
               type="button"
               className="btn btn-primary btn-sm"
               style={{ marginTop: '0.75rem' }}
-              onClick={() => setPickerOpen(true)}
+              onClick={() => setWurfOpen(true)}
             >
-              Rezept wählen
+              Wurf
             </button>
           </div>
         )}
       </section>
+
+      {box && packFor && (
+        <section style={{ marginTop: '1.5rem' }}>
+          <h2 style={{ fontSize: '1.15rem', margin: '0 0 0.5rem' }}>
+            Brotdose für {formatDayLabel(packFor)}
+          </h2>
+          <LunchboxCard
+            day={box}
+            onPack={(packed) => markPacked(packFor, packed)}
+            onReroll={() => rerollLunchbox(packFor)}
+          />
+        </section>
+      )}
 
       <p style={{ marginTop: '1.5rem' }}>
         <Link to="/woche" style={{ color: 'var(--mq-brand)', fontWeight: 600 }}>
@@ -110,16 +144,7 @@ export function TodayPage() {
         </Link>
       </p>
 
-      {pickerOpen && (
-        <RecipePicker
-          recipes={recipes}
-          onPick={(id) => {
-            assignRecipe(today, id)
-            setPickerOpen(false)
-          }}
-          onClose={() => setPickerOpen(false)}
-        />
-      )}
+      {wurfOpen && <WurfSheet date={today} onClose={() => setWurfOpen(false)} />}
     </main>
   )
 }

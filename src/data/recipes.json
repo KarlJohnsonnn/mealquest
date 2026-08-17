@@ -6,7 +6,9 @@
     "minutesActive": 15,
     "minutesTotal": 40,
     "effort": "schnell",
-    "vibe": ["ofen"],
+    "vibe": [
+      "ofen"
+    ],
     "comfort": "leicht",
     "origin": "nordisch",
     "kid": {
@@ -15,17 +17,43 @@
       "sugarAdded": false,
       "verdict": "ok"
     },
-    "mealSlot": ["abend"],
+    "mealSlot": [
+      "abend"
+    ],
     "batchable": false,
     "leftoverQuality": "gut",
     "freezable": false,
     "ingredients": [
-      { "ingredientId": "lachs", "qty": 350, "unit": "g" },
-      { "ingredientId": "kartoffel", "qty": 600, "unit": "g" },
-      { "ingredientId": "brokkoli", "qty": 400, "unit": "g" },
-      { "ingredientId": "zitrone", "qty": 1, "unit": "stk" },
-      { "ingredientId": "olivenoel", "qty": 2, "unit": "el" },
-      { "ingredientId": "jodsalz", "qty": 1, "unit": "prise" }
+      {
+        "ingredientId": "lachs",
+        "qty": 350,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "kartoffel",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "brokkoli",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "zitrone",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "olivenoel",
+        "qty": 2,
+        "unit": "el"
+      },
+      {
+        "ingredientId": "jodsalz",
+        "qty": 1,
+        "unit": "prise"
+      }
     ],
     "steps": [
       "Ofen auf 200 °C vorheizen. Kartoffeln waschen, vierteln und mit Öl und wenig Jodsalz auf ein Blech geben.",
@@ -33,7 +61,11 @@
       "Lachs daneben legen, mit Zitronensaft beträufeln. Brokkoli dazu.",
       "Weitere 12–15 Minuten garen, bis der Fisch glasig ist. Erwachsene am Tisch nachsalzen."
     ],
-    "nutrition": { "kcal": 520, "protein_g": 38, "fiber_g": 8 },
+    "nutrition": {
+      "kcal": 520,
+      "protein_g": 38,
+      "fiber_g": 8
+    },
     "source": "eigene Formulierung"
   },
   {
@@ -43,7 +75,9 @@
     "minutesActive": 20,
     "minutesTotal": 35,
     "effort": "normal",
-    "vibe": ["topf/suppe"],
+    "vibe": [
+      "topf/suppe"
+    ],
     "comfort": "deftig",
     "origin": "asiatisch",
     "kid": {
@@ -52,21 +86,63 @@
       "sugarAdded": false,
       "verdict": "mit_anpassung"
     },
-    "mealSlot": ["abend"],
+    "mealSlot": [
+      "abend"
+    ],
     "batchable": true,
     "leftoverQuality": "gut",
     "freezable": true,
     "ingredients": [
-      { "ingredientId": "rote_linsen", "qty": 250, "unit": "g" },
-      { "ingredientId": "vollkornreis", "qty": 200, "unit": "g" },
-      { "ingredientId": "zwiebel", "qty": 2, "unit": "stk" },
-      { "ingredientId": "knoblauch", "qty": 2, "unit": "stk" },
-      { "ingredientId": "ingwer", "qty": 20, "unit": "g" },
-      { "ingredientId": "tomaten_dose", "qty": 400, "unit": "g" },
-      { "ingredientId": "kokosmilch", "qty": 200, "unit": "ml" },
-      { "ingredientId": "curry", "qty": 2, "unit": "tl" },
-      { "ingredientId": "rapsoel", "qty": 1, "unit": "el" },
-      { "ingredientId": "jodsalz", "qty": 1, "unit": "prise" }
+      {
+        "ingredientId": "rote_linsen",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "vollkornreis",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "zwiebel",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "knoblauch",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "ingwer",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomaten_dose",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "kokosmilch",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "curry",
+        "qty": 2,
+        "unit": "tl"
+      },
+      {
+        "ingredientId": "rapsoel",
+        "qty": 1,
+        "unit": "el"
+      },
+      {
+        "ingredientId": "jodsalz",
+        "qty": 1,
+        "unit": "prise"
+      }
     ],
     "steps": [
       "Reis nach Packungsangabe kochen.",
@@ -74,7 +150,11 @@
       "Curry kurz mitrösten, Linsen und Tomaten dazu, mit Wasser bedecken.",
       "20 Minuten köcheln, Kokosmilch unterrühren. Schärfe und Salz erst am Teller für Erwachsene."
     ],
-    "nutrition": { "kcal": 480, "protein_g": 24, "fiber_g": 14 },
+    "nutrition": {
+      "kcal": 480,
+      "protein_g": 24,
+      "fiber_g": 14
+    },
     "source": "eigene Formulierung"
   },
   {
@@ -84,7 +164,9 @@
     "minutesActive": 20,
     "minutesTotal": 30,
     "effort": "schnell",
-    "vibe": ["bowl"],
+    "vibe": [
+      "bowl"
+    ],
     "comfort": "leicht",
     "origin": "mediterran",
     "kid": {
@@ -93,28 +175,75 @@
       "sugarAdded": false,
       "verdict": "ok"
     },
-    "mealSlot": ["abend", "mittag"],
+    "mealSlot": [
+      "abend",
+      "mittag"
+    ],
     "batchable": true,
     "leftoverQuality": "ok",
     "freezable": false,
     "ingredients": [
-      { "ingredientId": "kichererbsen", "qty": 400, "unit": "g" },
-      { "ingredientId": "vollkornreis", "qty": 180, "unit": "g" },
-      { "ingredientId": "feta", "qty": 120, "unit": "g" },
-      { "ingredientId": "rucola", "qty": 80, "unit": "g" },
-      { "ingredientId": "gurke", "qty": 1, "unit": "stk" },
-      { "ingredientId": "tomate", "qty": 300, "unit": "g" },
-      { "ingredientId": "olivenoel", "qty": 2, "unit": "el" },
-      { "ingredientId": "zitrone", "qty": 1, "unit": "stk" },
-      { "ingredientId": "cumin", "qty": 1, "unit": "tl" },
-      { "ingredientId": "jodsalz", "qty": 1, "unit": "prise" }
+      {
+        "ingredientId": "kichererbsen",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "vollkornreis",
+        "qty": 180,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "feta",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "rucola",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "gurke",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "tomate",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "olivenoel",
+        "qty": 2,
+        "unit": "el"
+      },
+      {
+        "ingredientId": "zitrone",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "cumin",
+        "qty": 1,
+        "unit": "tl"
+      },
+      {
+        "ingredientId": "jodsalz",
+        "qty": 1,
+        "unit": "prise"
+      }
     ],
     "steps": [
       "Reis kochen. Kichererbsen abgießen, mit Kreuzkümmel und Öl in der Pfanne rösten.",
       "Gurke und Tomaten würfeln. Rucola waschen.",
       "Alles schichten, Feta darüberbröseln, mit Zitrone und wenig Salz abschmecken."
     ],
-    "nutrition": { "kcal": 510, "protein_g": 26, "fiber_g": 12 },
+    "nutrition": {
+      "kcal": 510,
+      "protein_g": 26,
+      "fiber_g": 12
+    },
     "source": "eigene Formulierung"
   },
   {
@@ -124,7 +253,9 @@
     "minutesActive": 25,
     "minutesTotal": 45,
     "effort": "normal",
-    "vibe": ["topf/suppe"],
+    "vibe": [
+      "topf/suppe"
+    ],
     "comfort": "deftig",
     "origin": "mexikanisch",
     "kid": {
@@ -133,29 +264,80 @@
       "sugarAdded": false,
       "verdict": "mit_anpassung"
     },
-    "mealSlot": ["abend"],
+    "mealSlot": [
+      "abend"
+    ],
     "batchable": true,
     "leftoverQuality": "gut",
     "freezable": true,
     "ingredients": [
-      { "ingredientId": "schwarze_bohnen", "qty": 400, "unit": "g" },
-      { "ingredientId": "suesskartoffel", "qty": 500, "unit": "g" },
-      { "ingredientId": "zwiebel", "qty": 1, "unit": "stk" },
-      { "ingredientId": "paprika", "qty": 2, "unit": "stk" },
-      { "ingredientId": "tomaten_dose", "qty": 400, "unit": "g" },
-      { "ingredientId": "mais", "qty": 200, "unit": "g" },
-      { "ingredientId": "cumin", "qty": 2, "unit": "tl" },
-      { "ingredientId": "paprikapulver", "qty": 1, "unit": "tl" },
-      { "ingredientId": "rapsoel", "qty": 1, "unit": "el" },
-      { "ingredientId": "avocado", "qty": 1, "unit": "stk", "optional": true },
-      { "ingredientId": "jodsalz", "qty": 1, "unit": "prise" }
+      {
+        "ingredientId": "schwarze_bohnen",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "suesskartoffel",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "zwiebel",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "paprika",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "tomaten_dose",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "mais",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cumin",
+        "qty": 2,
+        "unit": "tl"
+      },
+      {
+        "ingredientId": "paprikapulver",
+        "qty": 1,
+        "unit": "tl"
+      },
+      {
+        "ingredientId": "rapsoel",
+        "qty": 1,
+        "unit": "el"
+      },
+      {
+        "ingredientId": "avocado",
+        "qty": 1,
+        "unit": "stk",
+        "optional": true
+      },
+      {
+        "ingredientId": "jodsalz",
+        "qty": 1,
+        "unit": "prise"
+      }
     ],
     "steps": [
       "Süßkartoffel würfeln. Zwiebel und Paprika anbraten.",
       "Gewürze dazu, dann Tomaten, Bohnen, Mais und Süßkartoffel. Mit Wasser auffüllen.",
       "25 Minuten köcheln bis weich. Chili und Salz erst am Teller. Optional Avocado dazu."
     ],
-    "nutrition": { "kcal": 470, "protein_g": 20, "fiber_g": 16 },
+    "nutrition": {
+      "kcal": 470,
+      "protein_g": 20,
+      "fiber_g": 16
+    },
     "source": "eigene Formulierung"
   },
   {
@@ -165,7 +347,9 @@
     "minutesActive": 25,
     "minutesTotal": 30,
     "effort": "schnell",
-    "vibe": ["pfanne"],
+    "vibe": [
+      "pfanne"
+    ],
     "comfort": "deftig",
     "origin": "deutsch",
     "kid": {
@@ -174,27 +358,69 @@
       "sugarAdded": false,
       "verdict": "ok"
     },
-    "mealSlot": ["abend"],
+    "mealSlot": [
+      "abend"
+    ],
     "batchable": false,
     "leftoverQuality": "ok",
     "freezable": false,
     "ingredients": [
-      { "ingredientId": "haehnchen", "qty": 300, "unit": "g" },
-      { "ingredientId": "vollkornnudeln", "qty": 250, "unit": "g" },
-      { "ingredientId": "zucchini", "qty": 2, "unit": "stk" },
-      { "ingredientId": "paprika", "qty": 1, "unit": "stk" },
-      { "ingredientId": "zwiebel", "qty": 1, "unit": "stk" },
-      { "ingredientId": "karotte", "qty": 150, "unit": "g" },
-      { "ingredientId": "rapsoel", "qty": 1, "unit": "el" },
-      { "ingredientId": "paprikapulver", "qty": 1, "unit": "tl" },
-      { "ingredientId": "jodsalz", "qty": 1, "unit": "prise" }
+      {
+        "ingredientId": "haehnchen",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "vollkornnudeln",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "zucchini",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "paprika",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "zwiebel",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "karotte",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "rapsoel",
+        "qty": 1,
+        "unit": "el"
+      },
+      {
+        "ingredientId": "paprikapulver",
+        "qty": 1,
+        "unit": "tl"
+      },
+      {
+        "ingredientId": "jodsalz",
+        "qty": 1,
+        "unit": "prise"
+      }
     ],
     "steps": [
       "Nudeln kochen. Hähnchen in Streifen schneiden und scharf anbraten.",
       "Gemüse dazu, Paprikapulver einstreuen, 8–10 Minuten braten.",
       "Mit den Nudeln vermengen. Wenig salzen; Erwachsene am Tisch nachwürzen."
     ],
-    "nutrition": { "kcal": 540, "protein_g": 36, "fiber_g": 10 },
+    "nutrition": {
+      "kcal": 540,
+      "protein_g": 36,
+      "fiber_g": 10
+    },
     "source": "eigene Formulierung"
   },
   {
@@ -204,7 +430,10 @@
     "minutesActive": 25,
     "minutesTotal": 35,
     "effort": "normal",
-    "vibe": ["topf/suppe", "pfanne"],
+    "vibe": [
+      "topf/suppe",
+      "pfanne"
+    ],
     "comfort": "leicht",
     "origin": "asiatisch",
     "kid": {
@@ -213,28 +442,382 @@
       "sugarAdded": false,
       "verdict": "mit_anpassung"
     },
-    "mealSlot": ["abend"],
+    "mealSlot": [
+      "abend"
+    ],
     "batchable": true,
     "leftoverQuality": "gut",
     "freezable": true,
     "ingredients": [
-      { "ingredientId": "tofu", "qty": 400, "unit": "g" },
-      { "ingredientId": "vollkornreis", "qty": 200, "unit": "g" },
-      { "ingredientId": "brokkoli", "qty": 300, "unit": "g" },
-      { "ingredientId": "karotte", "qty": 150, "unit": "g" },
-      { "ingredientId": "zwiebel", "qty": 1, "unit": "stk" },
-      { "ingredientId": "kokosmilch", "qty": 400, "unit": "ml" },
-      { "ingredientId": "thai_currypaste", "qty": 1, "unit": "el" },
-      { "ingredientId": "sojasauce", "qty": 2, "unit": "el" },
-      { "ingredientId": "rapsoel", "qty": 1, "unit": "el" },
-      { "ingredientId": "limette", "qty": 1, "unit": "stk" }
+      {
+        "ingredientId": "tofu",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "vollkornreis",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "brokkoli",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "karotte",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "zwiebel",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "kokosmilch",
+        "qty": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredientId": "thai_currypaste",
+        "qty": 1,
+        "unit": "el"
+      },
+      {
+        "ingredientId": "sojasauce",
+        "qty": 2,
+        "unit": "el"
+      },
+      {
+        "ingredientId": "rapsoel",
+        "qty": 1,
+        "unit": "el"
+      },
+      {
+        "ingredientId": "limette",
+        "qty": 1,
+        "unit": "stk"
+      }
     ],
     "steps": [
       "Reis kochen. Tofu würfeln und knusprig anbraten, beiseite stellen.",
       "Zwiebel und Gemüse anbraten, Currypaste (sparsam — Rest für Erwachsene) mitrösten.",
       "Kokosmilch und Sojasauce dazu, 10 Minuten köcheln, Tofu unterheben. Mit Limette abschmecken."
     ],
-    "nutrition": { "kcal": 490, "protein_g": 28, "fiber_g": 11 },
+    "nutrition": {
+      "kcal": 490,
+      "protein_g": 28,
+      "fiber_g": 11
+    },
+    "source": "eigene Formulierung"
+  },
+  {
+    "id": "shakshuka",
+    "title": "Shakshuka mit Vollkornbrot",
+    "servings": 2.5,
+    "minutesActive": 20,
+    "minutesTotal": 25,
+    "effort": "schnell",
+    "vibe": [
+      "pfanne"
+    ],
+    "comfort": "deftig",
+    "origin": "orientalisch",
+    "kid": {
+      "spicy": "anpassbar",
+      "saltLevel": "anpassbar",
+      "sugarAdded": false,
+      "verdict": "mit_anpassung"
+    },
+    "mealSlot": [
+      "abend"
+    ],
+    "batchable": false,
+    "leftoverQuality": "ok",
+    "freezable": false,
+    "ingredients": [
+      {
+        "ingredientId": "ei",
+        "qty": 5,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "tomaten_dose",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "paprika",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "zwiebel",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "vollkornbrot",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "cumin",
+        "qty": 1,
+        "unit": "tl"
+      },
+      {
+        "ingredientId": "rapsoel",
+        "qty": 1,
+        "unit": "el"
+      },
+      {
+        "ingredientId": "jodsalz",
+        "qty": 1,
+        "unit": "prise"
+      }
+    ],
+    "steps": [
+      "Zwiebel und Paprika in Öl weich dünsten, Kreuzkümmel dazu.",
+      "Tomaten einrühren, 8 Minuten köcheln. Mulden drücken, Eier einschlagen.",
+      "Zugedeckt stocken lassen. Schärfe und Salz erst am Teller. Brot dazu."
+    ],
+    "nutrition": {
+      "kcal": 430,
+      "protein_g": 24,
+      "fiber_g": 9
+    },
+    "source": "eigene Formulierung"
+  },
+  {
+    "id": "linsen-bolognese",
+    "title": "Linsen-Bolognese mit Vollkornnudeln",
+    "servings": 2.5,
+    "minutesActive": 20,
+    "minutesTotal": 40,
+    "effort": "normal",
+    "vibe": [
+      "topf/suppe"
+    ],
+    "comfort": "deftig",
+    "origin": "mediterran",
+    "kid": {
+      "spicy": "nein",
+      "saltLevel": "anpassbar",
+      "sugarAdded": false,
+      "verdict": "ok"
+    },
+    "mealSlot": [
+      "abend"
+    ],
+    "batchable": true,
+    "leftoverQuality": "gut",
+    "freezable": true,
+    "ingredients": [
+      {
+        "ingredientId": "rote_linsen",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "vollkornnudeln",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "tomaten_dose",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "karotte",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "zwiebel",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "knoblauch",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "olivenoel",
+        "qty": 1,
+        "unit": "el"
+      },
+      {
+        "ingredientId": "jodsalz",
+        "qty": 1,
+        "unit": "prise"
+      }
+    ],
+    "steps": [
+      "Zwiebel, Knoblauch und Karotte würfeln, in Öl anschwitzen.",
+      "Linsen und Tomaten dazu, 20 Minuten köcheln.",
+      "Nudeln kochen, Soße darunterheben. Erwachsene am Tisch nachsalzen."
+    ],
+    "nutrition": {
+      "kcal": 500,
+      "protein_g": 26,
+      "fiber_g": 15
+    },
+    "source": "eigene Formulierung"
+  },
+  {
+    "id": "ofen-gemuese-feta",
+    "title": "Ofengemüse mit Feta und Vollkornreis",
+    "servings": 2.5,
+    "minutesActive": 15,
+    "minutesTotal": 40,
+    "effort": "schnell",
+    "vibe": [
+      "ofen"
+    ],
+    "comfort": "leicht",
+    "origin": "mediterran",
+    "kid": {
+      "spicy": "nein",
+      "saltLevel": "anpassbar",
+      "sugarAdded": false,
+      "verdict": "ok"
+    },
+    "mealSlot": [
+      "abend"
+    ],
+    "batchable": true,
+    "leftoverQuality": "ok",
+    "freezable": false,
+    "ingredients": [
+      {
+        "ingredientId": "suesskartoffel",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "zucchini",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "paprika",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "feta",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "vollkornreis",
+        "qty": 180,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "olivenoel",
+        "qty": 2,
+        "unit": "el"
+      },
+      {
+        "ingredientId": "jodsalz",
+        "qty": 1,
+        "unit": "prise"
+      }
+    ],
+    "steps": [
+      "Ofen 200 °C. Gemüse würfeln, mit Öl aufs Blech, 25 Minuten rösten.",
+      "Reis kochen. Feta in den letzten 8 Minuten dazu.",
+      "Alles anrichten, wenig salzen."
+    ],
+    "nutrition": {
+      "kcal": 480,
+      "protein_g": 18,
+      "fiber_g": 11
+    },
+    "source": "eigene Formulierung"
+  },
+  {
+    "id": "kartoffel-spinat-auflauf",
+    "title": "Kartoffel-Spinat-Auflauf",
+    "servings": 2.5,
+    "minutesActive": 25,
+    "minutesTotal": 55,
+    "effort": "projekt",
+    "vibe": [
+      "auflauf",
+      "ofen"
+    ],
+    "comfort": "deftig",
+    "origin": "deutsch",
+    "kid": {
+      "spicy": "nein",
+      "saltLevel": "anpassbar",
+      "sugarAdded": false,
+      "verdict": "ok"
+    },
+    "mealSlot": [
+      "abend"
+    ],
+    "batchable": true,
+    "leftoverQuality": "gut",
+    "freezable": true,
+    "ingredients": [
+      {
+        "ingredientId": "kartoffel",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "spinat",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "skyr",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "ei",
+        "qty": 2,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "zwiebel",
+        "qty": 1,
+        "unit": "stk"
+      },
+      {
+        "ingredientId": "walnuesse",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredientId": "rapsoel",
+        "qty": 1,
+        "unit": "el"
+      },
+      {
+        "ingredientId": "jodsalz",
+        "qty": 1,
+        "unit": "prise"
+      }
+    ],
+    "steps": [
+      "Kartoffeln in Scheiben, 10 Minuten vorkochen. Ofen 190 °C.",
+      "Zwiebel dünsten, Spinat zusammenfallen lassen. Mit Skyr und Ei verrühren.",
+      "Schichten, Nüsse obenauf, 25 Minuten überbacken."
+    ],
+    "nutrition": {
+      "kcal": 520,
+      "protein_g": 28,
+      "fiber_g": 10
+    },
     "source": "eigene Formulierung"
   }
 ]

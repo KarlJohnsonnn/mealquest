@@ -17,10 +17,10 @@ Host: HTTPS Static Site (Render) → Safari → Zum Homescreen
 
 iOS: Homescreen-PWA ist von ITP-7-Tage-Löschung ausgenommen. Trotzdem JSON-Backup.
 
-## Phase 1 — Wochenende-MVP (diese Iteration)
+## Phase 1 — Wochenende-MVP (erledigt)
 
 - Typen laut Spec
-- 6 Seed-Rezepte + Zutaten
+- 6 Seed-Rezepte + Zutaten (erweitert in Phase 2)
 - Wochenplan: 3 Brot-Abende vorbelegt, Kochabende manuell
 - Eltern-Mittag auto: `reste` / `schnitten`
 - Einkaufsliste aggregiert nach Aisle, abhakbar
@@ -29,11 +29,11 @@ iOS: Homescreen-PWA ist von ITP-7-Tage-Löschung ausgenommen. Trotzdem JSON-Back
 - PWA + Homescreen-Hinweis + JSON Export/Import
 - Portionen 4,5 pro Kochabend
 
-**Nicht in Phase 1:** Wurf, Cooldown, Vorrat, Brotdose, Constraint-Hints, Rezeptformular.
+## Phase 2 — Täglicher Nutzen (diese Iteration)
 
-## Phase 2 — Täglicher Nutzen
+Brotdosen-Rotation (5 Kita-Tage, Cooldown 3 Tage), Wochen-Wurf (3 Kandidaten: Nehmen / Neu / Nie wieder), CookLog, Abholtag → nur `effort: schnell`. Brotdose fließt in die Einkaufsliste.
 
-Brotdosen-Rotation (5 Kita-Tage), Wochen-Wurf (3 Kandidaten: Nehmen / Neu / Nie wieder), CookLog, Abholtag → nur `effort: schnell`.
+**Nicht in Phase 2:** Vorrat, Constraint-Hints, Rezeptformular.
 
 ## Phase 3 — Einkauf
 

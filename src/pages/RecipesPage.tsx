@@ -35,7 +35,7 @@ export function RecipesPage() {
       <h1 className="brand" style={{ fontSize: '1.6rem' }}>
         Rezepte
       </h1>
-      <p className="lead">{recipes.length} Gerichte · Phase 1 Seed</p>
+      <p className="lead">{recipes.length} Gerichte · Seed</p>
 
       <div
         style={{
