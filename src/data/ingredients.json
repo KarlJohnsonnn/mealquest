@@ -6,7 +6,9 @@
     "perishable": true,
     "pantryStaple": false,
     "defaultUnit": "stk",
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "knoblauch",
@@ -15,7 +17,9 @@
     "perishable": true,
     "pantryStaple": false,
     "defaultUnit": "stk",
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "karotte",
@@ -25,7 +29,9 @@
     "pantryStaple": false,
     "defaultUnit": "g",
     "packSize": 500,
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "paprika",
@@ -34,7 +40,9 @@
     "perishable": true,
     "pantryStaple": false,
     "defaultUnit": "stk",
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "zucchini",
@@ -43,7 +51,9 @@
     "perishable": true,
     "pantryStaple": false,
     "defaultUnit": "stk",
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "brokkoli",
@@ -53,7 +63,9 @@
     "pantryStaple": false,
     "defaultUnit": "g",
     "packSize": 500,
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "spinat",
@@ -63,7 +75,9 @@
     "pantryStaple": false,
     "defaultUnit": "g",
     "packSize": 200,
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "tomate",
@@ -72,7 +86,9 @@
     "perishable": true,
     "pantryStaple": false,
     "defaultUnit": "g",
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "gurke",
@@ -81,7 +97,9 @@
     "perishable": true,
     "pantryStaple": false,
     "defaultUnit": "stk",
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "zitrone",
@@ -99,7 +117,9 @@
     "pantryStaple": false,
     "defaultUnit": "g",
     "packSize": 1000,
-    "tags": ["wholegrain"]
+    "tags": [
+      "wholegrain"
+    ]
   },
   {
     "id": "suesskartoffel",
@@ -109,7 +129,9 @@
     "pantryStaple": false,
     "defaultUnit": "g",
     "packSize": 500,
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "rucola",
@@ -119,7 +141,9 @@
     "pantryStaple": false,
     "defaultUnit": "g",
     "packSize": 100,
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "skyr",
@@ -129,7 +153,9 @@
     "pantryStaple": false,
     "defaultUnit": "g",
     "packSize": 500,
-    "tags": ["protein"]
+    "tags": [
+      "protein"
+    ]
   },
   {
     "id": "feta",
@@ -139,7 +165,9 @@
     "pantryStaple": false,
     "defaultUnit": "g",
     "packSize": 200,
-    "tags": ["protein"]
+    "tags": [
+      "protein"
+    ]
   },
   {
     "id": "ei",
@@ -149,7 +177,9 @@
     "pantryStaple": false,
     "defaultUnit": "stk",
     "packSize": 10,
-    "tags": ["protein"]
+    "tags": [
+      "protein"
+    ]
   },
   {
     "id": "lachs",
@@ -159,7 +189,10 @@
     "pantryStaple": false,
     "defaultUnit": "g",
     "packSize": 250,
-    "tags": ["fish_oily", "protein"]
+    "tags": [
+      "fish_oily",
+      "protein"
+    ]
   },
   {
     "id": "haehnchen",
@@ -169,7 +202,10 @@
     "pantryStaple": false,
     "defaultUnit": "g",
     "packSize": 400,
-    "tags": ["meat", "protein"]
+    "tags": [
+      "meat",
+      "protein"
+    ]
   },
   {
     "id": "rote_linsen",
@@ -179,7 +215,10 @@
     "pantryStaple": true,
     "defaultUnit": "g",
     "packSize": 500,
-    "tags": ["legume", "protein"]
+    "tags": [
+      "legume",
+      "protein"
+    ]
   },
   {
     "id": "kichererbsen",
@@ -189,7 +228,10 @@
     "pantryStaple": true,
     "defaultUnit": "g",
     "packSize": 400,
-    "tags": ["legume", "protein"]
+    "tags": [
+      "legume",
+      "protein"
+    ]
   },
   {
     "id": "schwarze_bohnen",
@@ -199,7 +241,10 @@
     "pantryStaple": true,
     "defaultUnit": "g",
     "packSize": 400,
-    "tags": ["legume", "protein"]
+    "tags": [
+      "legume",
+      "protein"
+    ]
   },
   {
     "id": "vollkornreis",
@@ -209,7 +254,9 @@
     "pantryStaple": true,
     "defaultUnit": "g",
     "packSize": 500,
-    "tags": ["wholegrain"]
+    "tags": [
+      "wholegrain"
+    ]
   },
   {
     "id": "vollkornnudeln",
@@ -219,7 +266,9 @@
     "pantryStaple": true,
     "defaultUnit": "g",
     "packSize": 500,
-    "tags": ["wholegrain"]
+    "tags": [
+      "wholegrain"
+    ]
   },
   {
     "id": "haferflocken",
@@ -229,7 +278,9 @@
     "pantryStaple": true,
     "defaultUnit": "g",
     "packSize": 500,
-    "tags": ["wholegrain"]
+    "tags": [
+      "wholegrain"
+    ]
   },
   {
     "id": "vollkornbrot",
@@ -239,7 +290,9 @@
     "pantryStaple": false,
     "defaultUnit": "g",
     "packSize": 500,
-    "tags": ["wholegrain"]
+    "tags": [
+      "wholegrain"
+    ]
   },
   {
     "id": "tomaten_dose",
@@ -334,7 +387,9 @@
     "pantryStaple": true,
     "defaultUnit": "g",
     "packSize": 200,
-    "tags": ["nuts"]
+    "tags": [
+      "nuts"
+    ]
   },
   {
     "id": "kichererbsen_mehl",
@@ -344,7 +399,9 @@
     "pantryStaple": true,
     "defaultUnit": "g",
     "packSize": 400,
-    "tags": ["legume"]
+    "tags": [
+      "legume"
+    ]
   },
   {
     "id": "mais",
@@ -354,7 +411,9 @@
     "pantryStaple": true,
     "defaultUnit": "g",
     "packSize": 300,
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "avocado",
@@ -363,7 +422,9 @@
     "perishable": true,
     "pantryStaple": false,
     "defaultUnit": "stk",
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "limette",
@@ -380,7 +441,9 @@
     "perishable": true,
     "pantryStaple": false,
     "defaultUnit": "bund",
-    "tags": ["veg"]
+    "tags": [
+      "veg"
+    ]
   },
   {
     "id": "thai_currypaste",
@@ -398,6 +461,153 @@
     "pantryStaple": false,
     "defaultUnit": "g",
     "packSize": 400,
-    "tags": ["protein"]
+    "tags": [
+      "protein"
+    ]
+  },
+  {
+    "id": "frischkaese",
+    "name": "Frischkäse",
+    "aisle": "kuehlregal",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 200,
+    "tags": [
+      "protein"
+    ]
+  },
+  {
+    "id": "schnittkaese",
+    "name": "Schnittkäse",
+    "aisle": "kuehlregal",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 200,
+    "tags": [
+      "protein"
+    ]
+  },
+  {
+    "id": "butter",
+    "name": "Butter",
+    "aisle": "kuehlregal",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 250
+  },
+  {
+    "id": "hummus",
+    "name": "Hummus",
+    "aisle": "kuehlregal",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 200,
+    "tags": [
+      "legume"
+    ]
+  },
+  {
+    "id": "marmelade",
+    "name": "Marmelade",
+    "aisle": "trockenware",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "g",
+    "packSize": 250
+  },
+  {
+    "id": "kohlrabi",
+    "name": "Kohlrabi",
+    "aisle": "obst_gemuese",
+    "perishable": false,
+    "pantryStaple": false,
+    "defaultUnit": "stk",
+    "tags": [
+      "veg"
+    ]
+  },
+  {
+    "id": "cherrytomaten",
+    "name": "Cherrytomaten",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 250,
+    "tags": [
+      "veg"
+    ]
+  },
+  {
+    "id": "apfel",
+    "name": "Äpfel",
+    "aisle": "obst_gemuese",
+    "perishable": false,
+    "pantryStaple": false,
+    "defaultUnit": "stk",
+    "tags": [
+      "veg"
+    ]
+  },
+  {
+    "id": "banane",
+    "name": "Bananen",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "stk",
+    "tags": [
+      "veg"
+    ]
+  },
+  {
+    "id": "weintrauben",
+    "name": "Weintrauben",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "g",
+    "packSize": 500,
+    "tags": [
+      "veg"
+    ]
+  },
+  {
+    "id": "birne",
+    "name": "Birnen",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "stk",
+    "tags": [
+      "veg"
+    ]
+  },
+  {
+    "id": "mandarine",
+    "name": "Mandarinen",
+    "aisle": "obst_gemuese",
+    "perishable": true,
+    "pantryStaple": false,
+    "defaultUnit": "stk",
+    "tags": [
+      "veg"
+    ]
+  },
+  {
+    "id": "beeren",
+    "name": "Beeren (TK)",
+    "aisle": "tiefkuehl",
+    "perishable": false,
+    "pantryStaple": true,
+    "defaultUnit": "g",
+    "packSize": 300,
+    "tags": [
+      "veg"
+    ]
   }
 ]

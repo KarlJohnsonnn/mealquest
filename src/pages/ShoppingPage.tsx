@@ -75,7 +75,7 @@ export function ShoppingPage() {
         <div className="banner">
           <strong>Noch leer</strong>
           <p className="lead" style={{ margin: 0 }}>
-            Im Wochenplan Kochabende mit Rezepten füllen — dann erscheint die Liste.
+            Rezepte im Wochenplan wählen — Brotdose steht schon mit drauf.
           </p>
         </div>
       )}

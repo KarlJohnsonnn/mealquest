@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { createEmptyWeekPlan, setEveningRecipe } from './planner'
 import { buildShoppingList, formatShoppingShareText } from './shopping'
+import { generateWeekLunchboxes } from './lunchbox'
 import type { Ingredient, Recipe } from '../types'
 import recipesJson from '../data/recipes.json'
 import ingredientsJson from '../data/ingredients.json'
@@ -94,13 +95,22 @@ describe('buildShoppingList', () => {
     expect(text).toContain('[ ]')
     expect(text).toMatch(/TROCKENWARE|OBST/)
   })
+
+  it('includes lunchbox bread and produce for the week', () => {
+    const plan = createEmptyWeekPlan('2026-08-03')
+    const boxes = generateWeekLunchboxes('2026-08-03')
+    const list = buildShoppingList(plan, recipes, ingredients, {}, boxes)
+    const bread = list.main.find((l) => l.ingredientId === 'vollkornbrot')
+    expect(bread).toBeTruthy()
+    expect(bread?.fromRecipes).toContain('Brotdose')
+    expect((bread?.qty ?? 0) >= 400).toBe(true)
+  })
 })
 
 describe('bread → next lunch', () => {
   it('maps bread evening to schnitten lunch next day', () => {
     const plan = createEmptyWeekPlan('2026-08-03')
     const wed = plan.slots.find((s) => s.date === '2026-08-05' && s.slot === 'mittag')
-    // Tue is bread → Wed lunch schnitten
     expect(wed?.kind).toBe('schnitten')
   })
 })

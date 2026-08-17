@@ -53,14 +53,23 @@ h3,
 button,
 a {
   -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+input,
+textarea,
+select {
+  font-size: 16px;
 }
 
 .app-shell {
   max-width: 28rem;
   margin: 0 auto;
   min-height: 100dvh;
+  min-height: 100svh;
   display: flex;
   flex-direction: column;
+  padding-top: env(safe-area-inset-top);
   padding-bottom: calc(4.5rem + env(safe-area-inset-bottom));
 }
 
@@ -136,6 +145,10 @@ a {
   font: inherit;
   font-weight: 600;
   cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
   transition: transform 0.15s ease, background 0.15s ease;
 }
 
@@ -302,4 +315,72 @@ a {
 
 .recipe-option:active {
   background: color-mix(in srgb, var(--mq-brand) 8%, transparent);
+}
+
+.iphone-steps,
+.iphone-notes {
+  margin: 0.6rem 0 0;
+  padding-left: 1.15rem;
+  color: var(--mq-muted);
+  font-size: 0.95rem;
+}
+
+.iphone-notes {
+  margin-top: 1.25rem;
+}
+
+.url-box {
+  margin: 1rem 0 0.6rem;
+  padding: 0.7rem 0.8rem;
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, #fff 70%, var(--mq-paper));
+  border: 1px solid var(--mq-line);
+  word-break: break-all;
+  font-size: 0.85rem;
+}
+
+.qr {
+  display: block;
+  margin: 0.85rem auto 0.2rem;
+  width: 240px;
+  height: 240px;
+  background: #fff;
+  border-radius: 0.75rem;
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.4rem 0;
+}
+
+.tab {
+  border: 1px solid var(--mq-line);
+  background: transparent;
+  border-radius: 999px;
+  padding: 0.3rem 0.7rem;
+  font: inherit;
+  font-size: 0.78rem;
+  color: var(--mq-muted);
+  cursor: pointer;
+}
+
+.tab.active {
+  background: var(--mq-brand);
+  border-color: var(--mq-brand);
+  color: #f4f7f3;
+}
+
+.tab:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.lunchbox-list {
+  list-style: none;
+  margin: 0.45rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.3rem;
 }

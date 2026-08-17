@@ -7,17 +7,36 @@ import {
   getSlot,
   recipeById,
 } from '../lib/planner'
-import { RecipePicker } from '../components/RecipePicker'
+import { isPickupDay } from '../lib/wurf'
+import { WurfSheet } from '../components/WurfSheet'
+
+const DOW_SHORT = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So']
 
 export function WeekPage() {
-  const { ready, plan, recipes, assignRecipe, clearRecipe, makeBread, newWeek } =
-    useApp()
+  const {
+    ready,
+    plan,
+    recipes,
+    prefs,
+    setPrefs,
+    clearRecipe,
+    makeBread,
+    newWeek,
+  } = useApp()
   const [pickDate, setPickDate] = useState<string | null>(null)
 
   const days = useMemo(
     () => Array.from({ length: 7 }, (_, i) => addDays(plan.weekStart, i)),
     [plan.weekStart],
   )
+
+  function togglePickup(dow: number) {
+    const has = prefs.pickupWeekdays.includes(dow)
+    const pickupWeekdays = has
+      ? prefs.pickupWeekdays.filter((d) => d !== dow)
+      : [...prefs.pickupWeekdays, dow].sort((a, b) => a - b)
+    setPrefs({ ...prefs, pickupWeekdays })
+  }
 
   if (!ready) {
     return (
@@ -39,14 +58,38 @@ export function WeekPage() {
         </button>
       </div>
 
+      <p className="lead" style={{ marginBottom: '0.35rem' }}>
+        Abholtage (nur schnelle Gerichte)
+      </p>
+      <div className="filter-row" style={{ marginBottom: '0.75rem' }}>
+        {DOW_SHORT.map((label, dow) => (
+          <button
+            key={label}
+            type="button"
+            className={`tab${prefs.pickupWeekdays.includes(dow) ? ' active' : ''}`}
+            onClick={() => togglePickup(dow)}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
       {days.map((date) => {
         const evening = getSlot(plan, date, 'abend')
         const lunch = getSlot(plan, date, 'mittag')
         const recipe = recipeById(recipes, evening?.recipeId)
+        const pickup = isPickupDay(date, prefs.pickupWeekdays)
 
         return (
           <div key={date} className="slot-row">
-            <div className="slot-day">{formatDayLabel(date)}</div>
+            <div className="slot-day">
+              {formatDayLabel(date)}
+              {pickup && (
+                <div className="pill" style={{ display: 'block' }}>
+                  Abhol
+                </div>
+              )}
+            </div>
             <div className="slot-body">
               <div>
                 <span className="pill">Mittag · </span>
@@ -77,7 +120,7 @@ export function WeekPage() {
                     style={{ marginLeft: '0.25rem' }}
                     onClick={() => setPickDate(date)}
                   >
-                    Wählen
+                    Wurf
                   </button>
                 )}
               </div>
@@ -114,14 +157,7 @@ export function WeekPage() {
       })}
 
       {pickDate && (
-        <RecipePicker
-          recipes={recipes}
-          onPick={(id) => {
-            assignRecipe(pickDate, id)
-            setPickDate(null)
-          }}
-          onClose={() => setPickDate(null)}
-        />
+        <WurfSheet date={pickDate} onClose={() => setPickDate(null)} />
       )}
     </main>
   )

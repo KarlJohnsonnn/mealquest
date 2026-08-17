@@ -104,6 +104,43 @@ export interface CookLog {
   note?: string
 }
 
+export type LunchboxKind = 'schnitte' | 'gemuese' | 'obst' | 'extra'
+
+export interface LunchboxSlot {
+  kind: LunchboxKind
+  ingredientId: string
+}
+
+export interface LunchboxDay {
+  date: string
+  items: LunchboxSlot[]
+  packed: boolean
+}
+
+export type Effort = Recipe['effort']
+export type Vibe = string
+
+export interface WurfFilters {
+  effort?: Effort
+  vibe?: string
+}
+
+export interface AppPrefs {
+  pickupWeekdays: number[]
+  neverAgain: string[]
+  skipCount: Record<string, number>
+}
+
+export const DEFAULT_PREFS: AppPrefs = {
+  pickupWeekdays: [2, 4],
+  neverAgain: [],
+  skipCount: {},
+}
+
+export const COOLDOWN_WEEKS = 4
+export const LUNCHBOX_COOLDOWN_DAYS = 3
+export const KITA_WEEKDAYS = [0, 1, 2, 3, 4] as const
+
 /** Kochabend: 2 Erwachsene + 1 Kind + 2 Erwachsenen-Reste */
 export const COOKED_DINNER_PORTIONS = 4.5
 

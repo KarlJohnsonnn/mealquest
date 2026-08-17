@@ -1,9 +1,13 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { dismissHomescreen, isHomescreenDismissed } from '../lib/storage'
 
 function isIos(): boolean {
   if (typeof navigator === 'undefined') return false
-  return /iPad|iPhone|iPod/.test(navigator.userAgent)
+  const ua = navigator.userAgent
+  const classic = /iPad|iPhone|iPod/.test(ua)
+  const ipadOs = navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1
+  return classic || ipadOs
 }
 
 function isStandalone(): boolean {
@@ -51,6 +55,9 @@ export function HomescreenBanner() {
           >
             Verstanden
           </button>
+          <Link to="/iphone" className="btn btn-ghost btn-sm">
+            Anleitung
+          </Link>
         </div>
       </div>
     </div>
